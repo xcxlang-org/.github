@@ -1,6 +1,6 @@
-XCX is a statically typed, multi-paradigm backend language built in Rust. HTTP, SQLite, JSON, crypto, and file I/O are part of the language itself - no frameworks, no ORMs, no boilerplate. Write logic; the runtime handles the rest.
+XCX is a statically typed, multi-paradigm backend language built in Rust. Zero imports. HTTP, SQLite, JSON, crypto, and file I/O are part of the language itself - no frameworks, no ORMs, no boilerplate. Write logic; the runtime handles the rest.
 
-Current release: **[XCX 5.0a](https://github.com/xcxlang-org/xcx/releases/tag/v5.0a)** (December 20, 2026).
+Current release: **[XCX 5.0a](https://github.com/xcxlang-org/xcx/releases/tag/v5.0a)**.
 
 ## Core repositories
 
