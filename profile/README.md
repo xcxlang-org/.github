@@ -1,4 +1,4 @@
-XCX is a statically typed, multi-paradigm backend language built in Rust. Zero imports. HTTP, SQLite, JSON, crypto, and file I/O are part of the language itself - no frameworks, no ORMs, no boilerplate. Write logic; the runtime handles the rest.
+XCX is a statically typed, multi-paradigm backend programming language with zero-import built-ins for HTTP, SQLite, JSON, SMTP, cryptography, and file I/O. It provides the essentials for building small and medium-sized services, with packages available when you need them.
 
 Current release: **[XCX 5.0a](https://github.com/xcxlang-org/xcx/releases/tag/v5.0a)**.
 
